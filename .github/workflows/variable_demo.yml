@@ -16,7 +16,7 @@ jobs:
   job2:
    runs-on: ubuntu-latest
    env:
-     MYJOB-PYTHON-VERSION: 3.8  # At Job Level
+     MYJOB-PYTHON-VERSION: "3.x"  # At Job Level
    steps:
     - name: Checkout code
       uses: actions/checkout@v4
