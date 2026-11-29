@@ -2,7 +2,7 @@ name: workflow variables
 on:
  push:
 env:
- PYTHON_VERSION: 3.9      # At main level
+ PYTHON_VERSION: "3.X"      # At main level
 jobs:
   job1:
    runs-on: ubuntu-latest
